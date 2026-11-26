@@ -1,18 +1,17 @@
 # Deployment Information
 
 ## Public URL
-<!-- Thay bằng URL public thật sau khi deploy 06-lab-complete/ lên Railway hoặc Render -->
-https://your-agent.up.railway.app
+https://daovanhiep-day14-production-agent.onrender.com
 
 ## Platform
-Railway (hoặc Render)
+Render (Web Service Docker + Render Key Value / Redis)
 
 ## Test Commands
 
 Đặt biến môi trường trước khi chạy tự kiểm:
 
 ```bash
-export BASE="https://your-agent.up.railway.app"
+export BASE="https://daovanhiep-day14-production-agent.onrender.com"
 export AGENT_API_KEY="YOUR_KEY"
 ```
 

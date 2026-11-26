@@ -145,8 +145,8 @@ Sau khi test xong đã dọn stack bằng `docker compose -f 02-docker/productio
 
 ### Exercise 3.1 / 3.2 — Deploy Agent Part 6 (`06-lab-complete/`)
 
-- **Nền tảng:** `<Railway hoặc Render — điền sau khi deploy>`
-- **Public URL:** `<https://your-agent-url — điền sau khi deploy>`
+- **Nền tảng:** Render (Web Service Docker + Render Key Value / Redis)
+- **Public URL:** https://daovanhiep-day14-production-agent.onrender.com
 - **Chi tiết & lệnh kiểm thử:** xem [`DEPLOYMENT.md`](DEPLOYMENT.md) và ảnh trong thư mục `screenshots/`.
 
 ### So sánh `railway.toml` và `render.yaml`
